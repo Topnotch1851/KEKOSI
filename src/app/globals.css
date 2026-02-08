@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbfbfc;
+  --foreground: #101318;
+  --accent: #000000;
+  --accent-foreground: #ffffff;
+  --primary: var(--accent);
+  --primary-foreground: var(--accent-foreground);
+  --muted: #f1f4fa;
+  --muted-foreground: rgba(16, 19, 24, 0.7);
+  --border: rgba(16, 19, 24, 0.12);
+  --input: rgba(16, 19, 24, 0.12);
+  --ring: rgba(0, 0, 0, 0.45);
+  --secondary: rgba(0, 0, 0, 0.12);
+  --secondary-foreground: var(--foreground);
+  --destructive: #e11d48;
+  --destructive-foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --font-sans: var(--font-kekosi-sans);
+  --font-serif: var(--font-kekosi-sans);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b1220;
+    --foreground: #e9eef7;
+    --accent: #ffffff;
+    --accent-foreground: #0b1220;
+    --primary: var(--accent);
+    --primary-foreground: var(--accent-foreground);
+    --muted: rgba(233, 238, 247, 0.08);
+    --muted-foreground: rgba(233, 238, 247, 0.72);
+    --border: rgba(233, 238, 247, 0.14);
+    --input: rgba(233, 238, 247, 0.14);
+    --ring: rgba(255, 255, 255, 0.5);
+    --secondary: rgba(255, 255, 255, 0.16);
+    --secondary-foreground: var(--foreground);
+    --destructive: #fb7185;
+    --destructive-foreground: #0b1220;
+  }
+}
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes meteor {
+  0% {
+    transform: rotate(215deg) translateX(0);
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: rotate(215deg) translateX(-500px);
+    opacity: 0;
+  }
+}
+
+.animate-meteor-effect {
+  animation: meteor 5s linear infinite;
+}
